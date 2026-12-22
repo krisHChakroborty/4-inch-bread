@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub Cravers Training Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="hero">
+    <span class="tag">SUBWAY TRAINING & SOP GUIDE</span>
+    <h1>Subway Training Guide</h1>
+    <p>Learn the correct preparation process step by step</p>
+</header>
+
+<main class="container">
+
+    <!-- CATEGORY PAGE -->
+    <section id="category-page">
+        <h2 class="section-heading">Select Training Category</h2>
+
+        <button class="category-card" id="open-subcravers" type="button">
+            <span class="category-icon">🥪</span>
+            <span class="category-info">
+                <span class="small-tag">10 CM • 4 INCH</span>
+                <strong>SUB CRAVERS</strong>
+                <span>Sub Cravers recipes and preparation</span>
+            </span>
+            <span class="arrow">›</span>
+        </button>
+    </section>
+
+    <!-- RECIPE PAGE -->
+    <section id="recipe-page" hidden>
+
+        <button class="back-button" id="back-button" type="button">
+            ← Back to Categories
+        </button>
+
+        <div class="recipe-heading">
+            <span class="small-tag">SUB CRAVERS • 10 CM / 4 INCH</span>
+            <h2 id="recipe-title">Classic Veggie Cravers</h2>
+            <p id="recipe-subtitle">Preparation Guide</p>
+        </div>
+
+        <section class="language-panel">
+            <label for="language-select">Choose Language / भाषा चुनें</label>
+            <select id="language-select">
+                <option value="en">English</option>
+                <option value="hi">हिंदी (Hindi)</option>
+                <option value="bn">বাংলা (Bangla)</option>
+                <option value="mr">मराठी (Marathi)</option>
+                <option value="kn">ಕನ್ನಡ (Kannada)</option>
+            </select>
+        </section>
+
+        <section class="progress-section">
+            <div class="progress-heading">
+                <h3 id="progress-heading">Your Training Progress</h3>
+                <span id="progress-text">0 / 12 Completed</span>
+            </div>
+            <div class="progress-track">
+                <div id="progress-fill"></div>
+            </div>
+        </section>
+
+        <div class="process-heading">
+            <h2 id="process-title">Preparation Process</h2>
+            <p id="process-subtitle">Follow all 12 steps carefully.</p>
+        </div>
+
+        <div id="steps-container"></div>
+
+        <section id="finish-card" class="finish-card" hidden>
+            <div class="finish-icon">🎉</div>
+            <h2 id="finish-title">Training Completed!</h2>
+            <p id="finish-description">You have completed all 12 steps.</p>
+        </section>
+    </section>
+
+</main>
+
+<footer>
+    Subway Training Guide • Sub Cravers
+</footer>
+
+</body>
+</html>
